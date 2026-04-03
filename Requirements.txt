@@ -1,0 +1,18 @@
+## 📄 Hardware & Software Requirements
+
+### 🔧 Hardware Requirements
+
+* System: Minimum 4GB RAM
+* Processor: Intel i3 or above
+* Storage: 10GB free space
+* **Camera/Webcam: Required for recording candidate interview videos**
+* Microphone: Required for capturing candidate voice responses
+
+### 💻 Software Requirements
+
+* Operating System: Windows / Linux
+* Python 3.8
+* Django 2.1.7
+* MySQL Database
+* VS Code / PyCharm (IDE)
+* Web Browser (Google Chrome recommended)
